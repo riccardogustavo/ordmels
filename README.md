@@ -32,7 +32,7 @@ All derivatives (gradients and Hessians) are computed exactly via
 
 ```r
 # install.packages("remotes")
-remotes::install_github("riccardogustavo/ordmels")
+remotes::install_github("richardwoermann/ordmels")
 ```
 
 The package contains C++20 code, so a working compiler toolchain is required.
