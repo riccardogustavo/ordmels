@@ -1,0 +1,34 @@
+Package: ordmels
+Type: Package
+Title: Ordinal Mixed-Effects Location Scale Models
+Version: 0.0.9
+Authors@R: c(
+    person("Richard", "Woermann", email = "r.woermann@uni-muenster.de",
+           role = c("aut", "cre")))
+Description: ...
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+URL: https://github.com/riccardogustavo/ordmels
+BugReports: https://github.com/riccardogustavo/ordmels/issues
+Imports: 
+    fastGHQuad,
+    graphics,
+    Matrix,
+    mvtnorm,
+    nloptr,
+    qrng,
+    randtoolbox,
+    Rcpp,
+    RcppEigen,
+    spacefillr,
+    stats,
+    trust,
+    trustOptim,
+    utils
+LinkingTo:
+    Rcpp,
+    RcppEigen
+Config/roxygen2/version: 8.0.0
+Copyright: See inst/COPYRIGHTS
