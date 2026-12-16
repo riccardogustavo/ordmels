@@ -4,13 +4,16 @@ Title: Ordinal Mixed-Effects Location Scale Models
 Version: 0.0.9
 Authors@R: c(
     person("Richard", "Woermann", email = "r.woermann@uni-muenster.de",
-           role = c("aut", "cre")))
-Description: ...
+           role = c("aut", "cre")),
+    person("Steffen", "Nestler", role = c("ths", "ctb") )       
+           )
+Description: Maximum likelihood estimation of mixed-effects location scale
+    models for ordinal responses.
 License: GPL (>= 2)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-URL: https://github.com/riccardogustavo/ordmels
-BugReports: https://github.com/riccardogustavo/ordmels/issues
+URL: https://github.com/richardwoermann/ordmels
+BugReports: https://github.com/richardwoermann/ordmels/issues
 Imports: 
     fastGHQuad,
     graphics,
