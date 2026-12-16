@@ -5,7 +5,7 @@ Version: 0.0.9
 Authors@R: c(
     person("Richard", "Woermann", email = "r.woermann@uni-muenster.de",
            role = c("aut", "cre")),
-    person("Steffen", "Nestler", role = c("ths", "ctb") )       
+    person("Steffen", "Nestler", role = c("aut", "ths") )       
            )
 Description: Maximum likelihood estimation of mixed-effects location scale
     models for ordinal responses.
